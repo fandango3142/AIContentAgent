@@ -1,0 +1,5 @@
+{
+  "name": "Playground Content Agent with Asset Dump",
+  "description": "An AI-powered engine that extracts brand guidelines, visual identity, and executable asset prompts from websites and documents.",
+  "requestFramePermissions": []
+}
